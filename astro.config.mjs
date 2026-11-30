@@ -1,8 +1,10 @@
 import react from "@astrojs/react";
+import sitemap from "@astrojs/sitemap";
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  integrations: [react()],
+  site: "https://auralarcade.creativeranges.org",
+  integrations: [react(), sitemap()],
   output: "static",
   devToolbar: { enabled: false }
 });

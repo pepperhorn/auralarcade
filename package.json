@@ -16,6 +16,7 @@
   },
   "dependencies": {
     "@astrojs/react": "6.0.0",
+    "@astrojs/sitemap": "3.7.6",
     "astro": "6.4.8",
     "lucide-react": "1.23.0",
     "pitchy": "4.1.0",
